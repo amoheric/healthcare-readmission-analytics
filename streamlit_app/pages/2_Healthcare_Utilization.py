@@ -154,14 +154,14 @@ with admission_tab:
     ]
 
     if not admissions["rate_displayable"].all():
-    st.warning(
-        "Small-category reporting: Readmission percentages are not "
-        "displayed for admission categories containing fewer than "
-        "30 encounters. Aggregate encounter and readmission counts "
-        "remain visible in the table for transparency. "
-        "This is an interpretive presentation rule, not a privacy "
-        "disclosure control."
-    )
+        st.warning(
+            "Small-category reporting: Readmission percentages are not "
+            "displayed for admission categories containing fewer than "
+            "30 encounters. Aggregate encounter and readmission counts "
+            "remain visible in the table for transparency. "
+            "This is an interpretive presentation rule, not a privacy "
+            "disclosure control."
+        )
 
     if not small_admission_groups.empty:
         st.warning(

@@ -26,7 +26,7 @@ st.markdown(
     "Diabetes Hospital Readmission Analysis**"
 )
 
-st.caption(
+st.markdown(
     "**C0 Development Cohort | Historical Descriptive Analysis | 1999–2008**"
 )
 

@@ -27,9 +27,15 @@ st.markdown(
 )
 
 st.caption(
-    "Historical UCI Diabetes 130-US Hospitals dataset (1999–2008). "
-    "Descriptive statistics represent the training and validation "
-    "development cohort, not the patient-disjoint held-out test partition."
+    "**C0 Development Cohort | Historical Descriptive Analysis | 1999–2008**"
+)
+
+st.caption(
+    "Historical UCI Diabetes 130-US Hospitals dataset. "
+    "Descriptive statistics represent 86,547 encounters from the "
+    "C0 training and validation development cohort, not the "
+    "patient-disjoint held-out test partition or the revised C2 "
+    "research cohort (84,471 encounters)."
 )
 
 st.divider()

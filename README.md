@@ -1,100 +1,128 @@
-# Healthcare Readmission Analytics
+<div align="center">
 
-### Live Interactive Dashboard
+# 🏥 Healthcare Readmission Analytics
 
-**[Launch the Healthcare Readmission Analytics Dashboard](https://healthcare-readmission-analytics-i3gcjyhxok3hynnwe7trda.streamlit.app)**
+### Inside the Readmission Signal
+**What Machine Learning Sees — and What It Misses**
 
-An end-to-end healthcare analytics and machine-learning project using the UCI Diabetes 130-US Hospitals for Years 1999–2008 dataset to investigate 30-day hospital readmission risk.
+*An end-to-end healthcare data science, machine learning, SQL, and business intelligence portfolio.*
 
-The project combines data auditing, preprocessing, exploratory analysis, feature engineering, predictive modeling, patient-aware validation, model interpretability, PostgreSQL analytics, and BI reporting.
+[![Tableau Public](https://img.shields.io/badge/Tableau-Public%20Dashboard-0C5273?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/amoheric/viz/Healthcare_Readmission_Analytics_Public/00InsidetheReadmissionSignalHome)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://healthcare-readmission-analytics-i3gcjyhxok3hynnwe7trda.streamlit.app)
+[![Python](https://img.shields.io/badge/Python-Research-3776AB?style=for-the-badge&logo=python&logoColor=white)](#analytical-workflow)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Reporting-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](#postgresql-analytics-layer)
 
-> **Portfolio note:** This project is designed to demonstrate analytical reasoning, machine-learning evaluation discipline, SQL/data engineering, responsible model assessment, and communication of findings. It is not a clinical decision-support system and should not be used for patient-care decisions.
+**Python · scikit-learn · SQL · PostgreSQL · Tableau Public · Power BI · Streamlit**
+
+</div>
+
+> [!IMPORTANT]
+> **Research and portfolio use only.** This retrospective investigation uses UCI Diabetes 130-US Hospitals (1999–2008) data. Results are not externally or prospectively validated and are **not** suitable for clinical decision-making. The revised C2 research and the historical C0 reporting use different analytical populations and evaluation protocols.
+
+## 🚀 Explore the finished dashboards
+
+| Experience | What you can explore | Open |
+|:--|:--|:--|
+| **Tableau Public — Inside the Readmission Signal** | Revised C2 cohort, data quality, LR/RF/HGB comparison, clinical alert tradeoffs, supporting evidence | **[Launch Tableau ↗](https://public.tableau.com/app/profile/amoheric/viz/Healthcare_Readmission_Analytics_Public/00InsidetheReadmissionSignalHome)** |
+| **Streamlit — Interactive Analytics** | Historical C0 descriptive analytics and separately identified older model evaluations | **[Launch Streamlit ↗](https://healthcare-readmission-analytics-i3gcjyhxok3hynnwe7trda.streamlit.app)** |
+| **Power BI — Executive Reporting** | PostgreSQL-based historical C0 descriptive dashboard | **[View Power BI preview](docs/screenshots/power_bi/power_bi_dashboard.png)** |
+
+### 📊 Tableau Public | The primary revised research experience
+
+[![Inside the Readmission Signal — Tableau Public home dashboard](docs/screenshots/tableau/tableau_home.png)](https://public.tableau.com/app/profile/amoheric/viz/Healthcare_Readmission_Analytics_Public/00InsidetheReadmissionSignalHome)
+
+<div align="center"><sub>Click the dashboard to explore the live interactive Tableau experience.</sub></div>
+
+**Explore the five sections:** [01 Population](docs/screenshots/tableau/tableau_population.png) · [02 Data Quality](docs/screenshots/tableau/tableau_data_quality.png) · [03 Models](docs/screenshots/tableau/tableau_models.png) · [04 Tradeoffs](docs/screenshots/tableau/tableau_tradeoffs.png) · [05 Evidence](docs/screenshots/tableau/tableau_evidence.png)
+
+### 🟦 Power BI | Historical C0 executive analysis
+
+[![Power BI — C0 development cohort executive reporting](docs/screenshots/power_bi/power_bi_dashboard.png)](docs/screenshots/power_bi/power_bi_dashboard.png)
+
+Power BI visualizes historical descriptive reporting derived from PostgreSQL summaries. Its **C0** KPIs should not be interpreted as the revised **C2** modeling population.
+
+### 🔴 Streamlit | Five-page interactive dashboard
+
+<a href="https://healthcare-readmission-analytics-i3gcjyhxok3hynnwe7trda.streamlit.app"><img src="docs/screenshots/streamlit/executive_overview.png" alt="Streamlit C0 executive overview" width="710"></a>
+
+**View page screenshots:** [Executive Overview](docs/screenshots/streamlit/executive_overview.png) · [Patient Demographics](docs/screenshots/streamlit/patient_demographics.png) · [Healthcare Utilization](docs/screenshots/streamlit/healthcare_utilization.png) · [Predictive Modeling](docs/screenshots/streamlit/predictive_modeling.png) · [Model Evaluation](docs/screenshots/streamlit/model_evaluation.png)
+
+The Streamlit predictive-model pages preserve earlier historical notebook assessments; **they are not the newer C2 three-seed comparisons**.
 
 ---
 
-### Latest research and portfolio checks (November 2026)
+## 🔍 Research at a glance | Revised C2 study
 
-The public notebook/SQL/BI work remains available. The **revised retrospective research v1.1** and recent QA are documented separately:
+<table>
+<tr><th align="center">C2 encounters</th><th align="center">Unique patients</th><th align="center">Recorded &lt;30-day readmission</th><th align="center">Highest displayed Seed 42 AUROC</th></tr>
+<tr><td align="center"><strong>84,471</strong></td><td align="center"><strong>59,485</strong></td><td align="center"><strong>11.42%</strong></td><td align="center"><strong>0.6465</strong> (RF)</td></tr>
+</table>
 
-- [One-minute employer portfolio walkthrough](docs/portfolio/project_walkthrough.md)
-- [Patient-grouped research v1.1 findings and limitations](docs/research/revised_readmission_study_v1_1.md)
-- [Research reproducibility and release status](docs/research/reproducibility_status.md)
-- [SQL, Power BI and Streamlit QA status](docs/portfolio/qa_status_2026_11.md)
-- [Small-category interpretation and release policy](docs/portfolio/small_cell_presentation_policy.md)
+**Research question:** How well do common machine-learning methods discriminate recorded readmissions within 30 days, and what are the practical limitations of using their estimated risks to flag encounters?
 
-**Cohort/protocol boundary:** descriptive SQL/BI uses **C0 development (86,547 encounters; 9,677 recorded <30 readmissions)**, while revised internal model evaluation uses **C2 development (84,471 encounters; 9,643 events)**. Historical notebook model metrics are not directly comparable to revised P1 results. The manuscript is a draft prepared for possible advisor review; no external academic review is documented. The complete revised research-code release and interactive dashboard sign-off remain pending.
+### Revised Seed 42 calibrated C2 comparison
+
+| Model | AUROC ↑ | Average precision ↑ | Brier score ↓ |
+|:--|--:|--:|--:|
+| Logistic Regression (LR) | 0.6413 | 0.1962 | 0.098044 |
+| Random Forest (RF) | **0.6465** | 0.2014 | 0.097735 |
+| Histogram Gradient Boosting (HGB) | 0.6456 | **0.2021** | **0.097728** |
+
+The revised analysis examines **seeds 42, 43, and 44** with patient-aware internal evaluation. These figures are **Seed 42**, not external tests or estimates of clinical benefit.
+
+> **Key finding — detection versus alert burden:** At the HGB sensitivity-target operating point, **70.12% sensitivity** required flagging **52.87% of encounters**, with **15.14% positive predictive value** and roughly **449 false-positive flags per 1,000 encounters**. These are simulated retrospective screening outcomes, not live clinical alerts.
+
+**Uncertainty:** HGB minus LR paired Brier difference **−0.0003164**, with conditional patient-group bootstrap 95% interval **[−0.0004587, −0.0001821]**. HGB versus RF showed a near-zero difference (**approximately −0.0000073**) with an interval that crosses zero. Intervals condition on fixed out-of-fold predictions and do **not** include the full uncertainty of model refitting, selection, or clinical transfer.
+
+### Cohort boundaries: never combine C0 and C2
+
+| Measure | C0 — historical reporting cohort | C2 — revised primary development cohort |
+|:--|--:|--:|
+| Encounters | 86,547 | 84,471 |
+| Unique patients | 60,790 | 59,485 |
+| Recorded <30-day readmissions | 9,677 | 9,643 |
+| Recorded readmission rate | 11.18% | 11.42% |
+| Primary outputs | PostgreSQL, Power BI, descriptive Streamlit | Tableau Public, revised manuscript comparisons |
+
+These cohorts **overlap** and are **not independent samples**. The original source contains 101,766 historical encounters. Different cohort policies and evaluation protocols mean **historical notebook AUROCs should not be compared directly to revised C2 AUROCs**.
+
+### Research transparency
+
+- **Model assessment:** patient-grouped evaluation, sigmoid calibration, threshold analysis, model comparison, and conditional patient-cluster resampling.
+- **Limits:** no prospective/external validation; predictor timing at discharge not fully verified; retrospective observations are not causal.
+- **Calibration:** sparse fixed-width bins were excluded from the visual; omission procedures and uncertainty must be interpreted with documented limitations.
+- **Reproducibility:** the public historical notebook/SQL pipeline does **not** independently reproduce the entire revised C2 research pipeline. The manuscript is still an author-prepared draft.
+
+**Supporting evidence:** [Revised study summary (archived v1.1)](docs/research/revised_readmission_study_v1_1.md) · [Reproducibility scope](docs/research/reproducibility_status.md) · [Employer walkthrough](docs/portfolio/project_walkthrough.md) · [Dashboard QA](docs/portfolio/qa_status_2026_11.md)
 
 ---
 
-## Portfolio Showcase
+<details>
+<summary><strong>🧭 Jump to the full technical documentation</strong></summary>
 
-**Python | SQL | PostgreSQL | Machine Learning | Power BI | Streamlit**
+- [Problem & Objective](#problem--objective)
+- [Project Architecture](#project-architecture)
+- [C0 Historical Dataset & Evaluation Boundary](#dataset--evaluation-boundary--historical-c0-notebook-workflow)
+- [Analytical Workflow](#analytical-workflow)
+- [Historical Model Results](#historical-notebook-model-results--different-evaluation-protocols)
+- [Responsible ML & Robustness](#responsible-ml--robustness)
+- [PostgreSQL Analytics Layer](#postgresql-analytics-layer)
+- [Reporting Views and Descriptive Findings](#reporting-views)
+- [Power BI](#power-bi-dashboard)
+- [Streamlit](#interactive-streamlit-dashboard)
+- [Technology Stack](#technology-stack)
+- [Repository Structure](#repository-structure)
+- [Reproducibility](#reproducibility)
+- [Limitations](#limitations)
+- [Dataset Attribution & License](#dataset-attribution--license)
 
-An end-to-end healthcare analytics platform combining
-reproducible data processing, relational reporting,
-business intelligence, predictive modeling, and
-responsible machine-learning evaluation.
+</details>
 
-### Explore the Project
+---
 
-- **[Launch the Live Streamlit Dashboard](https://healthcare-readmission-analytics-i3gcjyhxok3hynnwe7trda.streamlit.app)**
-- [Power BI Executive Dashboard](docs/screenshots/power_bi_dashboard.png)
-- [Streamlit Executive Overview](docs/screenshots/executive_overview.png)
-- [Patient Demographics](docs/screenshots/patient_demographics.png)
-- [Healthcare Utilization](docs/screenshots/healthcare_utilization.png)
-- [Predictive Modeling](docs/screenshots/predictive_modeling.png)
-- [Model Evaluation](docs/screenshots/model_evaluation.png)
+## Full technical documentation | Historical notebook, SQL, and dashboard development
 
-### Project Highlights
-
-| Component | Achievement |
-|---|---|
-| Source dataset | 101,766 historical hospital encounters |
-| Development reporting cohort | 86,547 encounters |
-| Observed 30-day readmission rate | 11.18% |
-| Database | PostgreSQL analytical and reporting schemas |
-| Business intelligence | Power BI executive dashboard |
-| Interactive analytics | Five-page Streamlit application |
-| Patient-disjoint held-out evaluation | Optimized Random Forest ROC-AUC: 0.6494 |
-| Patient-aware development validation | Histogram Gradient Boosting OOF ROC-AUC: 0.6439 |
-| Research evaluation | Calibration, uncertainty, interpretability, and subgroup robustness |
-
-**Evaluation boundary:** The optimized Random Forest was evaluated on a
-patient-disjoint held-out test partition. However, baseline models had
-previously been evaluated on that same test partition, so the optimized
-model's result should not be interpreted as a strictly untouched,
-single-use estimate of generalization performance.
-
-Histogram Gradient Boosting was evaluated using patient-grouped
-out-of-fold validation within the development cohort, not an
-independent held-out test.
-
-### Power BI — Executive Dashboard
-
-The Power BI report presents descriptive healthcare analytics
-derived from reusable PostgreSQL reporting views.
-
-![Power BI executive healthcare dashboard](docs/screenshots/power_bi_dashboard.png)
-
-### Streamlit — Interactive Research Dashboard
-
-The deployed Streamlit application provides five pages covering
-executive KPIs, patient demographics, healthcare utilization,
-predictive modeling, and responsible model evaluation.
-
-<img src="docs/screenshots/executive_overview.png"
-     alt="Streamlit healthcare readmission executive overview"
-     width="650">
-
-**Additional dashboard previews:**
-[Demographics](docs/screenshots/patient_demographics.png) ·
-[Healthcare Utilization](docs/screenshots/healthcare_utilization.png) ·
-[Predictive Modeling](docs/screenshots/predictive_modeling.png) ·
-[Model Evaluation](docs/screenshots/model_evaluation.png)
-
-All descriptive results are based on historical data.
-The dashboards are research and portfolio demonstrations,
-not clinical decision-support tools.
+The sections below preserve the project's detailed original workflow and technical record. **They principally document historical C0 work and earlier notebook modeling protocols.** The revised C2 comparisons above are distinct from these earlier metrics. Existing technical documentation is retained rather than silently recast as a reproduction of C2.
 
 ---
 
@@ -174,22 +202,22 @@ PostgreSQL 18
 
 ---
 
-## Dataset & Evaluation Boundary
+## Dataset & Evaluation Boundary — Historical C0 Notebook Workflow
 
 The project uses the UCI **Diabetes 130-US Hospitals for Years 1999–2008** dataset.
 
 The modeling workflow separates development data from a patient-disjoint held-out test partition.
 
-The development cohort contains:
+The **historical C0 reporting development cohort** contains:
 
 **86,547 encounters**
 
-The development cohort consists of:
+The historical C0 development cohort consists of:
 
 - Training partition: **71,520 encounters**
 - Validation partition: **15,027 encounters**
 
-The held-out test partition is kept separate from development-stage modeling and validation.
+The held-out test partition was patient-disjoint from development, but was **used for baseline evaluations before the optimized Random Forest test evaluation**, so it was not a strictly untouched single-use final test.
 
 This distinction is important because model selection and model evaluation should not be treated as the same activity.
 
@@ -321,9 +349,9 @@ Instead, model selection considers the intended screening objective and multiple
 
 ---
 
-## Final Model Results
+## Historical Notebook Model Results — Different Evaluation Protocols
 
-### Optimized Random Forest — Patient-Disjoint Held-Out Test
+### Optimized Random Forest — Historical Reused Patient-Disjoint Held-Out Test
 
 The optimized Random Forest was selected using development data and subsequently evaluated on the patient-disjoint held-out test partition, which had previously been used for baseline model evaluation.
 
@@ -356,7 +384,7 @@ in the quality of the model's probability estimates.
 
 ---
 
-### Candidate Model: Histogram Gradient Boosting
+### Historical Candidate Model: Histogram Gradient Boosting
 
 Histogram Gradient Boosting was subsequently investigated as a development-stage candidate.
 
@@ -566,9 +594,9 @@ The reporting views operate on the development analytical dataset and do not mod
 
 ---
 
-## SQL Reporting Results
+## SQL Reporting Results — Historical C0
 
-The PostgreSQL reporting layer confirms the development cohort contains:
+The PostgreSQL reporting layer confirms the historical **C0** development cohort contains:
 
 - **86,547 total encounters**
 - **9,677 30-day readmissions**
@@ -586,7 +614,7 @@ The similar target distributions between the development partitions provide a us
 
 ---
 
-## Descriptive Findings
+## Descriptive Findings — Historical C0
 
 ### Age
 
@@ -656,7 +684,7 @@ These values are observational summaries, not causal estimates.
 
 ---
 
-## Power BI Dashboard
+## Power BI Dashboard — Historical C0
 
 **Status: Dashboard completed**
 
@@ -698,7 +726,7 @@ The dashboard reporting logic remains separated from the machine-learning workfl
 
 ---
 
-## Interactive Streamlit Dashboard
+## Interactive Streamlit Dashboard — C0 Descriptive and Historical Modeling
 
 **Status: Deployed on Streamlit Community Cloud; five-page cloud functional validation completed.**
 
@@ -810,6 +838,7 @@ evaluation requirements.
 
 ### Business Intelligence
 
+- Tableau Public
 - Power BI
 - PostgreSQL reporting layer
 
@@ -845,6 +874,12 @@ healthcare-readmission-analytics/
 │   └── processed/
 │
 ├── docs/
+│   ├── screenshots/
+│   │   ├── tableau/       # 6 published-dashboard views
+│   │   ├── power_bi/      # C0 executive overview
+│   │   └── streamlit/     # 5 page screenshots
+│   ├── portfolio/
+│   └── research/
 │
 ├── models/
 │   └── model artifacts
@@ -890,6 +925,8 @@ healthcare-readmission-analytics/
 │   └── requirements.txt
 │
 ├── src/
+│
+├── Tableau/                 # local-only workbooks and private source CSVs (ignored)
 │
 ├── .gitignore
 ├── requirements.txt
@@ -982,7 +1019,9 @@ The SQL and Power BI reporting layers analyze the 86,547-encounter development c
 
 #### Power BI Connection and Refresh
 
-Open:
+The updated local presentation copy is `dashboard/Healthcare_Readmission_Analytics_PowerBI_C0_Final.pbix`. The earlier `dashboard/healthcare_readmission_dashboard.pbix` is a historical version. Only distribute individual PBIX files after a separate asset review.
+
+For the historical reproduction workflow, open:
 
 `dashboard/healthcare_readmission_dashboard.pbix`
 
@@ -999,7 +1038,7 @@ This project emphasizes evaluation discipline over maximizing a single metric.
 Important principles include:
 
 1. **Separate development and held-out test data.**
-2. **Do not use the held-out test set for iterative model development.**
+2. **Avoid test-set reuse for iterative model development; document historical reuse when it occurred.**
 3. **Use patient-aware validation when multiple encounters may belong to the same patient.**
 4. **Evaluate more than ROC-AUC.**
 5. **Examine calibration and probability quality.**
@@ -1130,10 +1169,13 @@ The most important methodological takeaway is that **model performance must be i
 | Interpretability | Complete |
 | PostgreSQL analytical layer | Complete |
 | PostgreSQL reporting views | Complete |
-| README / portfolio documentation | Complete |
-| Power BI dashboard | Complete |
+| README / portfolio documentation | Updated showcase candidate; commit pending |
+| Power BI dashboard | Completed — revised C0 presentation locally |
 | Streamlit interactive dashboard | Complete — deployed and verified |
-| Portfolio screenshots | Complete — six validated screenshots |
+| Portfolio screenshots | 12 updated dashboard screenshots organized by app locally; GitHub upload pending |
+| Tableau Public | Published and publicly accessible |
+| Revised C2 manuscript | Editorial closeout pending; not peer-reviewed |
+| Revised C2 pipeline public reproduction | Not yet independently demonstrated from the public repository |
 
 ---
 
@@ -1145,7 +1187,7 @@ This project uses the **Diabetes 130-US Hospitals for Years 1999–2008** datase
 
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-The original dataset contains 101,766 historical hospital encounters. This project applies preprocessing, feature engineering, partitioning, statistical analysis, and modeling to the source data. The public descriptive dashboard reports aggregate findings from the 86,547-encounter development cohort.
+The original dataset contains 101,766 historical hospital encounters. This project applies preprocessing, feature engineering, partitioning, statistical analysis, and modeling to the source data. The historical C0 Power BI/Streamlit descriptive dashboards report aggregate findings from the 86,547-encounter development cohort; the revised Tableau C2 dashboard uses a distinct 84,471-encounter study cohort.
 
 The dashboard also presents separately identified model-evaluation reports. Random Forest results originate from a patient-disjoint held-out test partition with documented prior baseline test use, whereas Histogram Gradient Boosting results represent patient-grouped out-of-fold development validation.
 
